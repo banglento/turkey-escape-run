@@ -1,6 +1,10 @@
 # Gobble Dash — The Great Thanksgiving Escape
 
-A turkey escape game for make.fun's `turkey-run-game-01` bounty ($250).
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/banglento/turkey-escape-run/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/banglento/turkey-escape-run/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+A turkey escape game for [make.fun](https://make.fun/bounty/turkey-run-game-01)'s `turkey-run-game-01` bounty ($250).
 
 Farmer Bram wants you for dinner. Run 1200 metres from the farmyard,
 through the barn and into the kitchen, and reach the woods — jump the
